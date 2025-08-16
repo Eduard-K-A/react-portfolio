@@ -1,0 +1,102 @@
+:root {
+  --main-accent: #2563eb;       /* Deep blue */
+  --secondary-accent: #1e293b;  /* Dark slate */
+  --light-bg: #f8fafc;          /* Off white */
+  --text-dark: #2e2e2e;         /* Almost black */
+  --primary-hover: #1d4ed8;     /* Darker blue hover */
+}
+
+img[src="me.png"] {
+  width: 200px;   /* Increase for larger size */
+  height: 200px;  /* Same as width to make it square */
+  object-fit: cover; /* Ensures it doesn't stretch */
+  border-radius: 8px; /* Optional: rounded corners */
+}
+
+section {
+  scroll-margin-top: 80px; /* adjust to navbar height */
+}
+
+body {
+  background-color: var(--light-bg);
+  color: var(--text-dark);
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  line-height: 1.7;
+}
+
+h2, h5, h6 {
+  color: var(--secondary-accent);
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+.badge {
+  background-color: var(--main-accent) !important;
+}
+
+.btn-primary {
+  background-color: var(--main-accent);
+  border: none;
+}
+
+/* Portfolio Cards */
+.portfolio-item {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.portfolio-item:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+#portfolio {
+  transition: background-color 0.5s ease;
+}
+
+/* Floating Button */
+button.position-fixed {
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  font-size: 1.5rem;
+  background-color: var(--main-accent);
+  color: #fff;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+button.position-fixed:hover {
+  background-color: var(--primary-hover);
+}
+
+/* Profile Image Styling */
+.profile-pic {
+  max-width: 220px;
+  border-radius: 50%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.profile-pic:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Paragraph Animation */
+
+/* Skills Badges */
+.skill-badge {
+  background-color: var(--main-accent);
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.skill-badge:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-3px);
+}
