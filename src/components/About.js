@@ -15,12 +15,13 @@ export default function About() {
             <img
               src={meImage}
               alt="Eduard King Anterola"
-              className="img-fluid shadow rounded-circle"
+              className="img-fluid shadow rounded"
               style={{
                 width: "250px",
                 height: "250px",
                 objectFit: "cover",
-                border: "5px solid white"
+                border: "5px solid white",
+                borderRadius: "10px"
               }}
             />
           </div>
